@@ -60,6 +60,7 @@ public class FirstTest {
         int total = (korean + english + math) /10;
         int average = (korean + english + math) /30;
         System.out.println(" 총점 : " + total);
-        System.out.println(" 평균 : " + average);
+        System.out.println("  평균 : " + average);
+
     }
 }
