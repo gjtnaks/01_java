@@ -11,7 +11,7 @@ public class RandomMaker {
     }
 
     public int generateInRange(int min, int max) {
-        int result = random.nextInt(max) + min;
+        int result = random.nextInt(max - min +1) + min;
         return result;
     }
 }

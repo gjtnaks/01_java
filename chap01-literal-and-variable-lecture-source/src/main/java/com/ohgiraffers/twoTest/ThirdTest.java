@@ -58,7 +58,7 @@ public class ThirdTest {
          * */
         RandomMaker randomMaker = new RandomMaker();
         System.out.println("1 ~ 100 난수 : " + randomMaker.generate());
-        System.out.println("50 ~ 60 난수 : " + randomMaker.generateInRange(50 ,10));
+        System.out.println("50 ~ 60 난수 : " + randomMaker.generateInRange(50 ,60));
 
 
         /* Q2. Math 클래스의 static 메소드를 활용해 다음 결과를 출력하세요.
