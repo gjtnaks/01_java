@@ -1,4 +1,4 @@
-package com.ohgiraffers.weekTest;
+package com.ohgiraffers.firstTest;
 
 public class FirstTest {
     public static void main(String[] args) {
